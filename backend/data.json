@@ -1,0 +1,111 @@
+{
+  "users": [
+  ],
+  "stocks": [
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc",
+      "price": 150
+    },
+    {
+      "symbol": "GOOG",
+      "name": "Alphabet Inc (Google)",
+      "price": 2800
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation",
+      "price": 380
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon.com Inc",
+      "price": 140
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla Inc",
+      "price": 250
+    },
+    {
+      "symbol": "META",
+      "name": "Meta Platforms Inc",
+      "price": 320
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "price": 480
+    },
+    {
+      "symbol": "JPM",
+      "name": "JPMorgan Chase & Co",
+      "price": 160
+    },
+    {
+      "symbol": "BAC",
+      "name": "Bank of America Corp",
+      "price": 35
+    },
+    {
+      "symbol": "WMT",
+      "name": "Walmart Inc",
+      "price": 165
+    },
+    {
+      "symbol": "MCD",
+      "name": "McDonald's Corporation",
+      "price": 280
+    },
+    {
+      "symbol": "SBUX",
+      "name": "Starbucks Corporation",
+      "price": 95
+    },
+    {
+      "symbol": "JNJ",
+      "name": "Johnson & Johnson",
+      "price": 155
+    },
+    {
+      "symbol": "V",
+      "name": "Visa Inc",
+      "price": 260
+    },
+    {
+      "symbol": "MA",
+      "name": "Mastercard Inc",
+      "price": 420
+    },
+    {
+      "symbol": "NFLX",
+      "name": "Netflix Inc",
+      "price": 450
+    },
+    {
+      "symbol": "DIS",
+      "name": "The Walt Disney Company",
+      "price": 110
+    },
+    {
+      "symbol": "NKE",
+      "name": "Nike Inc",
+      "price": 100
+    },
+    {
+      "symbol": "COST",
+      "name": "Costco Wholesale Corporation",
+      "price": 720
+    },
+    {
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "price": 120
+    }
+  ],
+  "comments": [],
+  "transactions": [
+  ],
+  "portfolios": [
+  ]
+}
